@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Rock paper scissors";
+}
+
+<div class="text-center">
+    <h3>@Model.Result</h3>
+    <h4>あなた: @Model.MyHand/ CPU: @Model.CpuHand</h4>
+    どれか1つ選んでください！
+</div>
+
+<form method="post">
+    <div class="text-center mt-3">
+        <button type="submit" name="MyNumber" value="0" class="btn btn-danger">グー</button>
+        <button type="submit" name="MyNumber" value="1" class="btn btn-warning">チョキ</button>
+        <button type="submit" name="MyNumber" value="2" class="btn btn-primary">パー</button>
+    </div>
+</form>
